@@ -1,0 +1,18 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+
+# Personal/Private files
+# client_sessions/  # 実際のクライアント情報が含まれる場合はコメントアウトを外す
+
